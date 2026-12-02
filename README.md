@@ -36,8 +36,7 @@ Explore the interactive Nassau Candy Shipping Analysis Dashboard:
 
 The research paper presents the complete project documentation, including the objectives, dataset description, methodology, exploratory analysis, findings, business insights, and recommendations.
 
-📥 **[Click Here to View Research Paper (PDF)](https://drive.google.com/file/d/1c-koi6-FnkQzqorkglKsag_ZjENCZ9Bh/view?usp=sharing)**
-
+📥 **[Click Here to View Research Paper (PDF)](https://drive.google.com/file/d/1VaRxrTi1mp6qwUzk_phtXqD0ad7oEZ_s/view?usp=sharing)***
 ---
 
 ---
