@@ -30,11 +30,15 @@ Explore the interactive Nassau Candy Shipping Analysis Dashboard:
 
 ---
 
+---
+
 ## 📄 Research Paper
 
-The research paper provides a detailed explanation of the project, including its objectives, dataset, methodology, analysis, findings, and business insights.
+The research paper presents the complete project documentation, including the objectives, dataset description, methodology, exploratory analysis, findings, business insights, and recommendations.
 
-📥 **[Click Here to View Research Paper (PDF)](Report/research paper.pdf)**
+📥 **[Click Here to View Research Paper (PDF)](https://drive.google.com/file/d/1c-koi6-FnkQzqorkglKsag_ZjENCZ9Bh/view?usp=sharing)**
+
+---
 
 ---
 ## 📊 Dashboard Features
