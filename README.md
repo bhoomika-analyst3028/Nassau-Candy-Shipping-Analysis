@@ -22,6 +22,21 @@ An interactive dashboard was developed using Python and Streamlit to explore bus
 - Excel
 - GitHub
 
+## 🌐 Live Dashboard
+
+Explore the interactive Nassau Candy Shipping Analysis Dashboard:
+
+[Click Here to View Live Dashboard](https://rekhpre5dyyjrvu5mk9q55.streamlit.app/)
+
+---
+
+## 📄 Research Paper
+
+The research paper provides a detailed explanation of the project, including its objectives, dataset, methodology, analysis, findings, and business insights.
+
+📥 **[Click Here to View Research Paper (PDF)](Report/research%20paper%20.pdf)**
+
+---
 ## 📊 Dashboard Features
 - Interactive business performance KPIs.
 - Region-wise sales analysis.
@@ -52,7 +67,7 @@ Nassau_Candy_Shipping_Analysis/
 ├── Dashboard/
 ├── Data_Cleaning/
 ├── Dataset/
-├── Report_and_Video/
+├── Report
 └── README.md
 ```
 
